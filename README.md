@@ -1,8 +1,7 @@
 # Web Component Analyzer
 
 > [!CAUTION]
-> This repository is a participant of [Kiroween](https://kiroween.devpost.com). So this repository is locked from December 5, 2025 to January 30, 2026.
-> During the period, I will modify the code at https://github.com/shibukawa/web-component-analyzer-temp.
+> This repository is a temporally repository during  [Kiroween](https://kiroween.devpost.com) judgement period of [original repository](https://github.com/shibukawa/web-component-analyzer). After the period from December 5, 2025 to January 30, 2026, this repository will be removed
 
 Visualize the internal structure of frontend components through Data Flow Diagrams (DFD) like the following mermaid.js style.
 
